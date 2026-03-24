@@ -1,0 +1,4 @@
+excel表格内容转Q&A知识库软件启动方法：
+1，打开项目文件，比如cd "E:\AI Coding\Aliexpress Knowlege2.0"
+2，npm run dev
+3，然后浏览器打开 http://localhost:3000 即可使用。
